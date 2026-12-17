@@ -1,0 +1,27 @@
+{
+  "dataset": "GSE16879 / E-GEOD-16879 (Arijs et al., PLoS ONE 2009, PMID 19956723)",
+  "portal": "EBI BioStudies ArrayExpress",
+  "cohort": "UC colon mucosa, BEFORE first infliximab infusion",
+  "n_samples": 24,
+  "n_responders": 8,
+  "n_nonresponders": 16,
+  "platform": "Affymetrix HG-U133 Plus 2.0 (A-AFFY-44 / GPL570)",
+  "probe_mapping": "Bioconductor hgu133plus2.db 3.13.0; Entrez IDs from MyGene",
+  "gene_level": "highest-mean-expression probe per gene, log2(x+1)",
+  "expression_matrix_sha256": "4f0ac8215ea54946aa0f755d0a094a813a3dfaed7c241da9183c17c8cda9e4d3",
+  "normalization": "GCOS-normalized signal (as provided by ArrayExpress per-sample tables)",
+  "statistics": "Mann-Whitney U for single genes; regularized logistic regression with LOOCV for signature",
+  "per_gene_AUC": {
+    "S100A8": 0.21875,
+    "USP30": 0.703125,
+    "CHMP4B": 0.8046875,
+    "SNX30": 0.671875,
+    "BAG3": 0.4765625
+  },
+  "signature_LOOCV_AUC": 0.6172,
+  "signature_full_AUC": 0.8594,
+  "python": "3.13.14",
+  "numpy": "2.5.5",
+  "warning": "n=24 in-cohort estimate; exploratory/hypothesis-generating only, not a validated clinical predictor.",
+  "run_time": "2026-12-12T11:23:14.836384"
+}

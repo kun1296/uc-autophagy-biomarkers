@@ -1,0 +1,16 @@
+cell_type,disease,n_cells,auc_mean,auc_median,modscore_mean
+Epithelial,HC,6713,0.072,0.0554,0.0011
+Epithelial,UC,933,0.0871,0.0569,0.0052
+Epithelial,CD,4701,0.0815,0.0613,0.0024
+Myeloid,HC,677,0.0836,0.0611,0.0273
+Myeloid,UC,1161,0.0949,0.089,0.041
+Myeloid,CD,1933,0.0723,0.042,0.0411
+T cell,HC,3249,0.0794,0.0792,0.0059
+T cell,UC,4270,0.0724,0.0689,0.0064
+T cell,CD,4609,0.0874,0.0877,0.0099
+Plasma cell,HC,3359,0.0997,0.1021,0.0046
+Plasma cell,UC,7664,0.0942,0.0946,0.0051
+Plasma cell,CD,4610,0.0912,0.0966,0.0065
+Stromal,HC,1172,0.1231,0.1213,0.0138
+Stromal,UC,870,0.1237,0.121,0.0199
+Stromal,CD,779,0.1363,0.1257,0.02

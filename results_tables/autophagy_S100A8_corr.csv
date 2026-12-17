@@ -1,0 +1,16 @@
+cell_type,disease,n,spearman_rho,p
+Epithelial,HC,6713,0.0052,0.669
+Epithelial,UC,933,0.1124,0.000585
+Epithelial,CD,4701,0.0367,0.0119
+Myeloid,HC,677,0.1446,0.000159
+Myeloid,UC,1161,-0.0926,0.00158
+Myeloid,CD,1933,-0.2642,3.13e-32
+T cell,HC,3249,nan,nan
+T cell,UC,4270,0.0238,0.12
+T cell,CD,4609,0.0256,0.0817
+Plasma cell,HC,3359,nan,nan
+Plasma cell,UC,7664,0.0158,0.167
+Plasma cell,CD,4610,0.0393,0.00764
+Stromal,HC,1172,-0.0284,0.332
+Stromal,UC,870,0.0311,0.359
+Stromal,CD,779,0.0616,0.0856

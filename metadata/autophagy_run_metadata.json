@@ -1,0 +1,17 @@
+{
+ "dataset": "CELLxGENE IBD/healthy-control; GSE214695/GSE235236/GSE234713 (Nat Commun 2023, 10.1038/s41467-023-40156-6)",
+ "h5ad_sha256": "64b5595c7c5375353918a2728c0f82c118cdfb731e4543e7cce43c461a20f1e9",
+ "n_cells": 46700,
+ "n_genes": 32354,
+ "autophagy_geneset": "GO:0006914, QuickGO human taxon 9606, experimental-backed, matched in matrix",
+ "n_autophagy_genes": 526,
+ "normalization": "log1p(counts per 10,000)",
+ "scores": {
+  "AUCell": "recovery AUC in per-cell expression rank",
+  "module": "mean(geneset) - mean of 100 expression-binned size-matched random sets"
+ },
+ "score_concordance_spearman": 0.3331,
+ "seed": 20261212,
+ "software": "Python 3.13, numpy, scipy, h5py, matplotlib",
+ "date": "2026-12-12"
+}

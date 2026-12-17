@@ -1,0 +1,15 @@
+comparison,level,n_group1,n_group0,mean_group1,mean_group0,pct_pos_group1,pct_pos_group0,auc_group1_over_group0,p_mannwhitney
+UC myeloid vs Epithelial,cell,2731,24685,0.1885,0.0019,7.18,0.17,0.535,0
+UC myeloid vs T/NK/ILC,cell,2731,13143,0.1885,0.0022,7.18,0.12,0.535,0
+UC myeloid vs B/Plasma,cell,2731,7303,0.1885,0.0021,7.18,0.1,0.535,0
+UC myeloid vs Stromal,cell,2731,10066,0.1885,0.0011,7.18,0.11,0.535,0
+UC myeloid vs Endothelial,cell,2731,3132,0.1885,0.0069,7.18,0.45,0.534,1.01e-43
+UC myeloid vs Mast,cell,2731,1908,0.1885,0.0027,7.18,0.16,0.535,3.39e-31
+UC vs HC myeloid,cell,2731,1601,0.1885,0.2278,7.18,8.62,0.493,0.093
+UC inflamed vs HC myeloid,cell,600,1601,0.4451,0.2278,15.67,8.62,0.537,6.4e-07
+UC inflamed vs non-inflamed myeloid,cell,600,2131,0.4451,0.1162,15.67,4.79,0.555,1.67e-20
+UC inflammatory MMP9+ macrophages vs other myeloid,cell,244,2487,0.1432,0.1929,5.33,7.36,0.49,0.247
+UC vs HC IDA_NRG1+_AREG+ macrophages,cell,180,384,2.202,0.7883,78.89,28.39,0.758,1.64e-27
+UC IDA_NRG1+_AREG+ macrophages vs other myeloid,cell,180,2487,2.202,0.1929,78.89,7.36,0.86,0
+UC vs HC myeloid,donor,8,7,0.8087,0.7636,100.0,100.0,0.536,0.867
+UC vs HC myeloid S100A8+ fraction,donor,8,7,0.1123,0.0992,100.0,100.0,0.527,0.908
